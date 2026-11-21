@@ -1,5 +1,7 @@
 # Gratuity Calculator
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Gratuity under the Payment of Gratuity Act, 1972: last drawn salary (Basic + DA) x 15 x completed years / 26, with the 5-year eligibility rule, the Rs 20 lakh cap and the s.10(10) tax-exemption figure. **Estimate only — not legal or tax advice.**
 
 ## Run
